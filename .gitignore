@@ -1,0 +1,24 @@
+# Ignore package zip files and backups
+web.zip
+web_backup/
+
+# Ignore Next.js dependencies and build folders
+web/node_modules/
+web/.next/
+web/out/
+web/build/
+web/next-env.d.ts
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# OS / IDE / Environment
+.DS_Store
+*.pem
+.env*
+.vercel
+.vscode/
+.idea/
